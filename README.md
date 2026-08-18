@@ -1,3 +1,5 @@
+
+
 See this [article](https://dev.to/yingzhong_xu_20d6f4c5d4ce/from-core-audio-to-llms-native-macos-audio-capture-for-ai-powered-tools-dkg) for more details.
 
 # Native Audio Manager for macOS
@@ -59,7 +61,7 @@ npm install
 
 Returns the current permission status for microphone and audio capture access. The status can be:
 
-- `notDetermined`: Permission hasn't been requested yet
+- `not_determined`: Permission hasn't been requested yet
 - `authorized`: Permission granted
 - `denied`: Permission explicitly denied
 - `restricted`: Permission restricted by system policy
